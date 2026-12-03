@@ -1,0 +1,16 @@
+Feature,MeanAbsSHAP
+Age,0.74723
+NumOfProducts,0.73806
+Geography_Germany,0.24776
+Gender_Male,0.22106
+IsActiveMember,0.19176
+EngagementProduct,0.15525
+BalanceSalaryRatio,0.13578
+Balance,0.11565
+EstimatedSalary,0.08943
+CreditScore,0.05963
+AgeTenure,0.05001
+Tenure,0.02908
+ProductDensity,0.02741
+Geography_Spain,0.01856
+HasCrCard,0.01774
